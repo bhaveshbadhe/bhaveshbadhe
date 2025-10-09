@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Bhavesh Badhe
 
-🎓 Final Year B.Tech IT Student | Cybersecurity & Networking | Penetration Testing | Ethical Hacking
+🎓 Final Year B.Tech IT Student | Cybersecurity & Networking | SDN Security | Building AI Based Threat Detection System
 
 I’m a **Cybersecurity professional and B.Tech IT (Final Year) student at Manipal University Jaipur**.
 I specialize in **network security, penetration testing, vulnerability analysis, and AI-driven threat detection**. With hands-on experience in **Python, Linux, SDN, and VMware**, I enjoy building, testing, and securing systems while exploring real-world IT challenges.
