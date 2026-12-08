@@ -17,24 +17,41 @@ I specialize in **network security, penetration testing, vulnerability analysis,
 * 🌐 **Systems & Virtualization** – Linux, Ubuntu, VMware, Windows Server
 * 🛡️ **Tools & Frameworks** – Burp Suite, Wireshark, Nmap, Metasploit, Kali Linux, ZAP, DirBuster
 * 🚀 **Projects & Research** – AI-based anomaly detection, secure web applications, and automation
+* 🤖 **Machine Learning** – Neural networks built from scratch, Random Forest classifiers, honest model evaluation
 
 ---
 
 ## 🛠 Tech Stack
 
-* **Languages:** Python, SQL, Bash, Java (basic)
+* **Languages:** Python, PHP, SQL, JavaScript, Bash, Java (basic)
+* **Web:** PHP, MySQL / MariaDB, HTML, CSS, Bootstrap, XAMPP
+* **Data & ML:** scikit-learn, pandas, Plotly Dash, neural networks (backpropagation, attention, Adam)
 * **Networking:** TCP/IP, Routing, DNS, SDN (Mininet), Virtualization
 * **Cybersecurity:** Threat Analysis, Vulnerability Scanning, AI-based Detection Systems
 * **Tools:** Burp Suite, Wireshark, Nmap, Metasploit, ZAP, DirBuster
+* **DevOps:** Git, GitHub Actions (CI), branch protection, testing workflows
 * **Platforms:** Linux, Ubuntu, Windows Server, VMware
 
 ---
 
-## 🏆 Academic Projects
+## 🏆 Featured Projects
 
-* **AI-Enhanced SDN Network Security & Simulation** – Built an AI-driven anomaly detection system for SDN, improving scalability and resilience in virtualized environments
-* **MUJ Project Allocation Portal** – Performed functional, security, and penetration testing for a project management portal
-* **Face Recognition Attendance System** – Automated attendance using Python, OpenCV, and MySQL
+### 🎓 [MUJ Project Allocation Portal](https://github.com/bhaveshbadhe/muj-project-allocation-portal)
+Web portal where students choose final-year projects and faculty manage allocations (PHP, MySQL).
+* 🤖 **AI Project Assistant** – Chatbot powered by **MujNet**, a neural network written from scratch in PHP: word and character-trigram embeddings, attention, hand-written backpropagation and Adam, with every equation [documented](https://github.com/bhaveshbadhe/muj-project-allocation-portal/blob/main/docs/MODEL_MATH.md). Understands English and Hinglish; picks the right intent on 82% of unseen questions, with an optional Gemini/Claude fallback for the rest
+* 🛡️ **Security** – Functional, security and penetration testing; prepared statements, CSRF protection and rate limiting in the chatbot API; removed hard-coded credentials
+* ⚙️ **CI** – GitHub Actions checks on every pull request and a protected main branch
+
+### 🌐 [AI SDN Dashboard](https://github.com/bhaveshbadhe/Ai-SDN-Dashboard)
+Interactive dashboard (Python, Dash, Plotly) that classifies SDN packet captures as benign or malicious with a Random Forest.
+* Time-based hold-out evaluation and leak-free features, so the reported accuracy reflects new traffic rather than memorised captures
+* Built-in data-quality check that flags mislabelled captures
+
+### 🔬 [SDN Dataset – Phase 1](https://github.com/bhaveshbadhe/SDN-Dataset-Phase1)
+Mininet topology and capture scripts for benign and attack traffic (SYN flood, ARP spoofing) used to train the detection models.
+
+### 📸 Face Recognition Attendance System
+Automated attendance using Python, OpenCV and MySQL.
 
 ---
 
