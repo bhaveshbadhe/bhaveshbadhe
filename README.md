@@ -1,73 +1,79 @@
 # 👋 Hi, I'm Bhavesh Badhe
 
-🎓 Final Year B.Tech IT Student | Cybersecurity & Networking | SDN Security | Building AI Based Threat Detection System
+🧭 **Product Analyst @ Acies LLP** | Aspiring Product Manager | Technical background in AI, Cybersecurity & Networking
 
-I’m a **Cybersecurity professional and B.Tech IT (Final Year) student at Manipal University Jaipur**.
-I specialize in **network security, penetration testing, vulnerability analysis, and AI-driven threat detection**. With hands-on experience in **Python, Linux, SDN, and VMware**, I enjoy building, testing, and securing systems while exploring real-world IT challenges.
+I'm a Product Analyst who owns product operations, workflow discovery and requirements for internal tools and business systems, and I lead a team through sprint planning and feature delivery. I like finding the real pain point behind a request, deciding what to build and what not to, and measuring whether it worked. With a B.Tech in IT and hands-on engineering experience, I work closely with developers and turn technical detail into clear product decisions.
 
-📍 Jaipur, Rajasthan, India
-🎓 Graduation Year: 2026
-
----
-
-## 🔥 What I Do
-
-* 🔐 **Cybersecurity & Networking** – Vulnerability assessment, threat mitigation, SDN simulations
-* 💻 **Programming & Scripting** – Python (advanced), Bash, SQL, basic Java
-* 🌐 **Systems & Virtualization** – Linux, Ubuntu, VMware, Windows Server
-* 🛡️ **Tools & Frameworks** – Burp Suite, Wireshark, Nmap, Metasploit, Kali Linux, ZAP, DirBuster
-* 🚀 **Projects & Research** – AI-based anomaly detection, secure web applications, and automation
-* 🤖 **Machine Learning** – Neural networks built from scratch, Random Forest classifiers, honest model evaluation
+📍 Panaji, Goa, India
+💼 Open to **Product Manager** roles: hybrid, onsite, remote or relocation
 
 ---
 
-## 🛠 Tech Stack
+## 💼 Experience
 
-* **Languages:** Python, PHP, SQL, JavaScript, Bash, Java (basic)
-* **Web:** PHP, MySQL / MariaDB, HTML, CSS, Bootstrap, XAMPP
-* **Data & ML:** scikit-learn, pandas, Plotly Dash, neural networks (backpropagation, attention, Adam)
-* **Networking:** TCP/IP, Routing, DNS, SDN (Mininet), Virtualization
-* **Cybersecurity:** Threat Analysis, Vulnerability Scanning, AI-based Detection Systems
-* **Tools:** Burp Suite, Wireshark, Nmap, Metasploit, ZAP, DirBuster
-* **DevOps:** Git, GitHub Actions (CI), branch protection, testing workflows
-* **Platforms:** Linux, Ubuntu, Windows Server, VMware
+### Product Analyst — Acies LLP
+*Jul 2026 – Present · Panaji, India*
+* Managed a team of 5 interns and engineers on the payroll module: assigning tasks, tracking sprint progress and enforcing quality standards
+* Planned and ran sprints for the **Revolutio** platform, turning HR and business requirements into prioritised backlogs, with a **94% on-time feature delivery rate**
+* Owned end-to-end delivery of new **Payroll Management System** features across 10 client accounts, from requirement discovery to live deployment
+* Defined 10 approval chains and master data configurations in the **Backbone ERP** module; 87% of features met production deadlines
+* Built dashboards and data models on **Revolutio BI / Data Hub** for ERP modules, improving reporting visibility by 85%
+
+### Product Development Intern — Acies LLP
+*Jan 2026 – Jul 2026 · Panaji, India*
+* Owned end-to-end delivery of a Payroll Management System on Revolutio for **300 clients**, from discovery to live deployment
+* Built a dependency-driven payroll computation engine in Python (CTC breakdowns, LOP deductions, tax slabs), resolving production issues for 300+ live clients
+* Translated HR and business requirements into system logic and user stories, with 85% on-time feature delivery
+* Led task delegation for an intern team: broke user stories into tasks and tracked sprint progress
+* Validated edge cases (mid-month joining, partial attendance, tax boundaries) to improve payroll accuracy
 
 ---
 
-## 🏆 Featured Projects
+## 🧩 Core Competencies
+
+* **Product Management:** Product discovery, PRD / FRD writing, user story mapping, feature prioritisation, roadmap planning, OKRs / KPIs, go-to-market support
+* **Team Leadership & Delivery:** Sprint planning, task delegation, backlog grooming, requirement refinement, cross-functional collaboration, stakeholder management
+* **Analytics & Research:** Adoption tracking, operational metrics, root cause analysis, usability testing
+* **Tools:** JIRA, Notion, Trello, Figma, Postman, SQL, Python, Excel / Google Sheets
+
+---
+
+## 🚀 Product Case Studies
 
 ### 🎓 [MUJ Project Allocation Portal](https://github.com/bhaveshbadhe/muj-project-allocation-portal)
-Web portal where students choose final-year projects and faculty manage allocations (PHP, MySQL).
-* 🤖 **AI Project Assistant** – Chatbot powered by **MujNet**, a neural network written from scratch in PHP: word and character-trigram embeddings, attention, hand-written backpropagation and Adam, with every equation [documented](https://github.com/bhaveshbadhe/muj-project-allocation-portal/blob/main/docs/MODEL_MATH.md). Understands English and Hinglish; picks the right intent on 82% of unseen questions, with an optional Gemini/Claude fallback for the rest
-* 🛡️ **Security** – Functional, security and penetration testing; prepared statements, CSRF protection and rate limiting in the chatbot API; removed hard-coded credentials
-* ⚙️ **CI** – GitHub Actions checks on every pull request and a protected main branch
+**Problem:** Final-year project allocation was manual and opaque. Students couldn't see which projects had seats, and faculty answered the same questions repeatedly.
+**What shipped:** A role-based portal for students, faculty and admins. Mapping the end-to-end workflows cut manual coordination effort by ~40%.
+**AI Project Assistant:** A chatbot that answers "who is my guide?" or "mera project kya hai?" from live portal data.
+* **Build vs. buy:** a small in-house model answers common questions instantly and for free; only uncertain questions go to an optional paid LLM (Gemini or Claude)
+* **Success defined up front:** on unseen questions, **58% are answered instantly at 96% precision**
+* **Privacy and quality:** the LLM sees only the asking user's data; credentials were removed from the code; every change goes through a testing branch with automated checks
 
-### 🌐 [AI SDN Dashboard](https://github.com/bhaveshbadhe/Ai-SDN-Dashboard)
-Interactive dashboard (Python, Dash, Plotly) that classifies SDN packet captures as benign or malicious with a Random Forest.
-* Time-based hold-out evaluation and leak-free features, so the reported accuracy reflects new traffic rather than memorised captures
-* Built-in data-quality check that flags mislabelled captures
-
-### 🔬 [SDN Dataset – Phase 1](https://github.com/bhaveshbadhe/SDN-Dataset-Phase1)
-Mininet topology and capture scripts for benign and attack traffic (SYN flood, ARP spoofing) used to train the detection models.
+### 🌐 [AI-Driven SDN Anomaly Detection](https://github.com/bhaveshbadhe/Ai-SDN-Dashboard)
+Led a 4-member team building an AI-driven anomaly detection system and dashboard for Software-Defined Networks.
+**Key product insight:** an early model looked 99.98% accurate because it had memorised the test setup. With an honest evaluation it was 82.8%, and part of the data was mislabelled, so the dashboard now **warns users about data quality** instead of showing a misleading number.
+Dataset and capture scripts: [SDN-Dataset-Phase1](https://github.com/bhaveshbadhe/SDN-Dataset-Phase1)
 
 ### 📸 Face Recognition Attendance System
-Automated attendance using Python, OpenCV and MySQL.
+Python/MySQL attendance system using facial recognition; preprocessing improvements reached 84% accuracy, with documented risks and a roadmap for future enhancements.
 
 ---
+
+## 🎓 Education
+
+* **B.Tech in Information Technology** — Manipal University Jaipur (2023 – 2026)
+* **Diploma in Information Technology** — Government Polytechnic, Daman (2020 – 2023)
 
 ## 📜 Certifications
 
-* 🛡️ Junior Cybersecurity Analyst Career Path – Cisco Networking Academy (2025)
-* ⚙️ JNCIA-DevOps (Associate) – Juniper Networks (2025)
-* 🐍 Python Essentials 1 & 2 – Cisco Networking Academy (2025)
-* ☁️ Google Cloud Study Jam – GDG MUJ (2024)
+* 🛡️ Junior Cybersecurity Analyst — Cisco Networking Academy
+* ⚙️ JNCIA-DevOps — Juniper Networks
+* 🐍 Python Essentials I & II — Cisco Networking Academy
+* ☁️ Google Cloud Study Jam — Google Developer Groups
 
 ---
 
 ## 📫 Connect with Me
 
 📧 **Email:** [badhebhavesh0706@gmail.com](mailto:badhebhavesh0706@gmail.com)
-🔗 **GitHub:** [bhaveshbadhe](https://github.com/bhaveshbadhe)
 💼 **LinkedIn:** [Bhavesh Badhe](https://www.linkedin.com/in/bhavesh-badhe)
-
----
+🔗 **GitHub:** [bhaveshbadhe](https://github.com/bhaveshbadhe)
